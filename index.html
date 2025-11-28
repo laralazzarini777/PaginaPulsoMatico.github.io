@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulsoMática - Robot de Monitoreo de Pulsaciones</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">PulsoMático</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">INICIO</a></li>
+                <li><a href="#proceso" class="nav-link">PROCESO</a></li>
+                <li><a href="#equipo" class="nav-link">QUIÉNES SOMOS</a></li>
+                <li><a href="#como-usar" class="nav-link">CÓMO USAR</a></li>
+                <li><a href="#contacto" class="nav-link">CONTACTO</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-main">PulsoMático</span>
+                    <span class="title-sub">Tu Robot de Salud</span>
+                </h1>
+
+                <p class="hero-description">
+                    Monitoreo inteligente de pulsaciones con tecnología Arduino.
+                    Precisión, confiabilidad y facilidad de uso en un solo dispositivo.
+                </p>
+
+                <button class="btn-secondary" onclick="scrollToSection('proceso')">
+                    Ver Cómo Funciona
+                </button>
+            </div>
+
+            <div class="hero-visual">
+                <div class="robot-container">
+                    <div class="robot">
+                        <div class="robot-head">
+                            <div class="robot-eyes">
+                                <div class="eye"></div>
+                                <div class="eye"></div>
+                            </div>
+                            <div class="robot-mouth"></div>
+                        </div>
+
+                        <div class="robot-body">
+                            <div class="heart-monitor">
+                                <div class="heart-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="robot-arms">
+                            <div class="arm left"></div>
+                            <div class="arm right"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="process">
+        <div class="container">
+            <h2 class="section-title">Nuestro Proceso</h2>
+
+            <div class="process-steps">
+                <div class="flow">
+                    <div class="diagrama">
+
+                        <!-- Paso 1 -->
+                        <div class="box red">Los datos llegan al Arduino</div>
+                        <div class="line line-down"></div>
+
+                        <!-- Paso 2 -->
+                        <div class="box blue">Se calcula el BPM</div>
+                        <div class="line line-down"></div>
+
+                        <!-- Decisión -->
+                        <div class="circle">¿Hay valores?</div>
+
+                        <!-- Rama NO -->
+                        <div class="branch-no">
+                            <div class="label">NO</div>
+                            <div class="line-right"></div>
+                            <div class="box black">"No se han detectado latidos"</div>
+                        </div>
+
+                        <!-- Rama SÍ -->
+                        <div class="label">SÍ</div>
+                        <div class="line line-down"></div>
+
+                        <!-- Paso 4 -->
+                        <div class="box orange">¿Dentro de qué rango están los valores?</div>
+                        <div class="line line-down-small"></div>
+
+                        <!-- Paso 5 -->
+                        <div class="range-options">
+
+                            <div class="range-item">
+                                <div class="line line-down-small"></div>
+                                <div class="box yellow">Debajo de la media</div>
+                                <div class="label">(Se enciende luz azul)</div>
+                            </div>
+
+                            <div class="range-item">
+                                <div class="line line-down-small"></div>
+                                <div class="box yellow">Normal</div>
+                                <div class="label">(Se enciende luz verde)</div>
+                            </div>
+
+                            <div class="range-item">
+                                <div class="line line-down-small"></div>
+                                <div class="box yellow">Encima de la media</div>
+                                <div class="label">(Se enciende luz roja)</div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección QUIÉNES SOMOS -->
+    <section id="equipo" class="team">
+        <div class="container">
+            <h2 class="section-title">Quiénes Somos</h2>
+            <div class="team-content">
+                <div class="team-text">
+                    <h3>Nuestro propósito</h3>
+                    <p>
+                     Somos estudiantes de WEB comprometidos con el bienestar de las personas.
+Este proyecto nace de nuestro interés por combinar el mundo de la salud con aquello que sabemos hacer: programar.
+                    </p>
+                    <p>
+                        PulsoMática representa nuestra visión de combinar la 
+                        simplicidad de Arduino con la precisión médica, 
+                        haciendo que el monitoreo de salud sea accesible para todos.
+                    </p>
+                    <div class="team-values">
+                        <div class="value">
+                            <span class="value-icon"></span>
+                            <span>Precisión</span>
+                        </div>
+                        <div class="value">
+                            <span class="value-icon"></span>
+                            <span>Innovación</span>
+                        </div>
+                        <div class="value">
+                            <span class="value-icon"></span>
+                            <span>Simplicidad</span>
+                        </div>
+                    </div>
+                </div>
+                <img src="img/WhatsApp Image 2025-11-26 at 06.53.34.jpeg" height="300px" width="480px ">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CÓMO USAR -->
+    <section id="como-usar" class="how-to">
+        <div class="container">
+            <h2 class="section-title">Cómo Usar PulsoMático</h2>
+            <div class="steps-container">
+                <div class="instruction-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Conecta el Dispositivo</h3>
+                        <p>Conecta PulsoMático a tu computadora mediante USB</p>
+                    </div>
+                </div>
+                <div class="instruction-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Coloca tu Dedo</h3>
+                        <p>Apoya suavemente tu dedo índice en el sensor</p>
+                    </div>
+                </div>
+                <div class="instruction-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Espera la Lectura</h3>
+                        <p>Mantén la posición por un minuto hasta obtener el resultado</p>
+                    </div>
+                </div>
+                <div class="instruction-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Visualiza tu Pulso</h3>
+                        <p>Observa tu frecuencia cardíaca en tiempo real por medio del led</p>
+                    </div>
+                </div>
+            </div>
+            <div class="demo-visual">
+                <div class="finger-sensor">
+                    <div class="finger"></div>
+                    <div class="sensor-area"></div>
+                </div>
+                <div class="pulse-display">
+                    <div class="pulse-reading">72 BPM</div>
+                    <div class="pulse-bar">
+                        <div class="pulse-bar-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CONTACTO -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>¡Hablemos!</h3>
+                    <p>¿Tenés preguntas sobre PulsoMático? ¿Querés colaborar con nosotros?</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <span> 📧 pulsomatica@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <span>📱 +54 9 297 428-7934</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon"></span>
+                            <span>📍 Comodoro Rivadavia, Chubut, Argentina</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Escuela n°746. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
